@@ -1,0 +1,184 @@
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[brazil]{babel} 
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage[pdftex]{hyperref}
+\usepackage{indentfirst}
+
+\sloppy
+
+\title{Redução de Perdas de Energia Elétrica em Ambientes Urbanos por Meio de Sistemas de Gestão Energética Inteligente}
+
+\author{
+Brício Thyers de Gois Macedo\inst{1},
+Bruno Saint Clair Silva Oliveira\inst{1},\\
+Luís Otávio de Oliveira Santos\inst{1},
+João Victor Oliveira Moura\inst{1},\\
+Maria Rita Melo de Souza\inst{1},
+}
+
+\address{
+Departamento de Computação (DCOMP)\\
+Universidade Federal de Sergipe (UFS)\\
+Av. Marechal Rondon, s/n -- Jardim Rosa Elze -- CEP 49100-000\\
+São Cristóvão -- SE -- Brazil
+\nextinstitute
+Programa de Pós-Graduação em Ciência da Computação (PROCC)\\
+Universidade Federal de Sergipe (UFS)\\
+Av. Marechal Rondon, s/n -- Jardim Rosa Elze -- CEP 49100-000\\
+São Cristóvão -- SE -- Brazil\\
+\email{veronica.nascimento@dcomp.ufs.br, gilton@dcomp.ufs.br}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\textbf{Context:} Electrical energy losses are a critical challenge in urban electrical distribution systems. 
+\textbf{Objective:} This work aims to propose an intelligent energy management system to reduce technical and non-technical losses. 
+\textbf{Method:} The Project Model Canvas is used as a project planning approach combined with smart grid technologies. 
+\textbf{Results:} The proposed system enables monitoring, fraud detection, and energy optimization. 
+\textbf{Conclusions:} The solution contributes to efficiency, sustainability, and cost reduction in urban energy systems.
+\end{abstract}
+
+\begin{resumo}
+\textbf{Contexto:} As perdas de energia elétrica representam um desafio relevante nos sistemas urbanos de distribuição. 
+\textbf{Objetivo:} Este trabalho tem como objetivo propor um sistema de gestão energética inteligente para reduzir perdas técnicas e não técnicas. 
+\textbf{Método:} Utiliza-se o Project Model Canvas aliado a tecnologias de redes elétricas inteligentes. 
+\textbf{Resultados:} O sistema permite monitoramento contínuo, detecção de fraudes e otimização do consumo energético. 
+\textbf{Conclusões:} A proposta contribui para eficiência, sustentabilidade e redução de custos.
+\end{resumo}
+
+\section{Introdução} \label{sec:introducao}
+
+O crescimento acelerado das cidades, aliado ao aumento constante da demanda por energia elétrica, tem evidenciado limitações estruturais nos sistemas de distribuição brasileiros. Um dos principais desafios enfrentados é o elevado índice de perdas energéticas, que compromete a eficiência do sistema elétrico, gera desperdício de recursos naturais e aumenta os custos operacionais do setor. Segundo a Agência Nacional de Energia Elétrica (ANEEL), as perdas totais no sistema de distribuição brasileiro atingem aproximadamente 14\% da energia injetada.
+
+As perdas técnicas decorrem das características físicas da rede elétrica, como resistência dos condutores e transformadores, enquanto as perdas não técnicas estão associadas a furtos, fraudes e manipulação de medidores. Esses fatores impactam diretamente a qualidade do fornecimento de energia e a sustentabilidade do sistema. Nesse contexto, torna-se fundamental adotar soluções tecnológicas capazes de apoiar o planejamento energético e a tomada de decisão no ambiente urbano.
+
+\subsection{Justificativa}
+\label{sec:justificativa}
+
+O elevado índice de perdas de energia elétrica no Brasil representa não apenas desperdício de recursos naturais, mas também impactos econômicos, sociais e ambientais relevantes. As perdas energéticas resultam no aumento dos custos operacionais das distribuidoras, que são repassados aos consumidores por meio das tarifas, onerando a população e comprometendo o acesso equitativo à energia elétrica.
+
+Além disso, o desperdício de energia implica maior necessidade de geração elétrica, contribuindo para o aumento das emissões de gases de efeito estufa e agravando os impactos ambientais. A adoção de sistemas de gestão energética inteligente possibilita o monitoramento contínuo da rede, a identificação rápida de falhas e irregularidades e o planejamento eficiente de ações corretivas e preventivas. Dessa forma, o projeto justifica-se por sua relevância econômica, ambiental, social e governamental, alinhando-se às políticas públicas de cidades inteligentes.
+
+\section{Objetivos}
+
+O objetivo geral deste projeto é reduzir de forma significativa as perdas técnicas e não técnicas no sistema de distribuição de energia elétrica em ambientes urbanos. Como objetivos específicos, destacam-se o monitoramento do consumo em tempo real, a otimização do uso de energia nos horários de pico, a implementação de redes elétricas inteligentes e medidores inteligentes, a detecção e prevenção de furtos e fraudes energéticas e a melhoria da eficiência operacional das distribuidoras.
+
+\section{Benefícios}
+
+Os benefícios do projeto incluem a redução dos custos operacionais das distribuidoras, economia no consumo de energia, diminuição dos impactos ambientais associados ao desperdício energético e melhoria da qualidade e confiabilidade do fornecimento de energia elétrica à população.
+
+\section{Descrição das próximas seções}
+
+As próximas seções deste trabalho apresentam o sistema proposto, sua arquitetura, requisitos, stakeholders, metodologia de execução, riscos, cronograma, custos e considerações finais do projeto.
+
+\section{O que será feito?} \label{sec:oque}
+
+Esta seção descreve o sistema proposto, suas funcionalidades, arquitetura e requisitos técnicos.
+
+\subsection{Produto}
+
+O produto consiste em um sistema de gestão energética inteligente que integra sensores, medidores inteligentes e uma plataforma de análise de dados em tempo real, permitindo monitoramento, detecção de perdas e apoio à tomada de decisão.
+
+\subsection{Trabalhos Relacionados}
+
+Diversos estudos abordam o uso de smart grids, IoT e medidores inteligentes como soluções para a redução de perdas energéticas, destacando ganhos de eficiência e confiabilidade nos sistemas elétricos.
+
+\subsection{Arquitetura Visão-Modelo 4+1}
+
+A arquitetura do sistema segue o modelo Visão-Modelo 4+1, contemplando as visões lógica, de desenvolvimento, de processo, física e de casos de uso, permitindo representar o sistema sob diferentes perspectivas e facilitar seu entendimento e implementação.
+
+\subsection{Requisitos}
+
+Os requisitos incluem monitoramento em tempo real, integração com sistemas das distribuidoras, segurança da informação, escalabilidade e geração de relatórios analíticos.
+
+\subsection{Telas do Sistema}
+
+A Figura \ref{fig:fluxo_sistema} apresenta um fluxo do processo principal do sistema proposto.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=12cm]{images/telas.jpg}
+\caption{Fluxo principal do sistema}
+\label{fig:fluxo_sistema}
+\end{figure}
+
+\section{Quem fará o projeto} \label{sec:quem}
+
+Esta seção apresenta os principais envolvidos no projeto.
+
+\subsection{Stakeholders e Fatores Externos}
+
+Os stakeholders do projeto incluem, de forma direta, as concessionárias de distribuição de energia elétrica, com destaque para a Energisa Sergipe, responsável pela distribuição de energia no estado de Sergipe, atuando como principal parceira na disponibilização de dados operacionais, integração dos sistemas e apoio à implementação das tecnologias propostas. Também fazem parte desse grupo os órgãos reguladores e fiscalizadores, como a Agência Nacional de Energia Elétrica (ANEEL), responsáveis pela definição de normas, acompanhamento regulatório e validação das ações relacionadas à eficiência energética.
+
+Além disso, as prefeituras municipais figuram como stakeholders estratégicos, especialmente por meio das secretarias de planejamento urbano, infraestrutura e meio ambiente, uma vez que são responsáveis pela formulação e execução de políticas públicas locais voltadas ao uso racional da energia e ao desenvolvimento de cidades inteligentes. As empresas de tecnologia, incluindo fornecedores de soluções em smart grids, Internet das Coisas (IoT), análise de dados e cibersegurança, também desempenham papel fundamental no desenvolvimento, implantação e manutenção do sistema de gestão energética inteligente.
+
+Por fim, os consumidores finais de energia elétrica, abrangendo os setores residencial, comercial, industrial e de serviços públicos, constituem stakeholders essenciais, uma vez que são diretamente impactados pela qualidade, confiabilidade e custo do fornecimento de energia elétrica, além de se beneficiarem da redução de perdas, da maior transparência no consumo e da melhoria geral do sistema elétrico.
+
+\subsubsection{Mapa de Empatia do Tomador de Decisão}
+
+A tomadora de decisão é representada pela Diretora de Planejamento Energético Municipal, que enfrenta desafios relacionados à infraestrutura antiga, limitações orçamentárias e ausência de dados em tempo real.
+
+\subsection{Equipe}
+
+\begin{itemize}
+  \item Brício Thyers de Gois Macedo: Pesquisa e escrita;
+  \item Bruno Saint Clair Silva Oliveira: Pesquisa e escrita;
+  \item Luís Otávio de Oliveira Santos: Pesquisa e escrita;
+  \item João Victor Oliveira Moura: Pesquisa e escrita;
+  \item Maria Rita Melo de Souza: Pesquisa e escrita;
+\end{itemize}
+
+\section{Como o projeto será feito?} \label{sec:Como}
+
+O projeto será desenvolvido de forma incremental, contemplando diagnóstico, desenvolvimento, implantação piloto e expansão.
+
+\subsection{Premissas}
+
+Assume-se que há perdas significativas no sistema elétrico e que as distribuidoras estão dispostas a modernizar suas redes.
+
+\subsection{Grupo de entregas}
+
+As entregas incluem o sistema desenvolvido, sensores instalados, relatórios analíticos e capacitação das equipes.
+
+\subsection{Restrições}
+
+As principais restrições envolvem custos iniciais elevados, adequações regulatórias e resistência à adoção tecnológica.
+
+\section{Quando e quanto?} \label{sec:quandoquanto}
+
+\subsection{Riscos}
+
+Os riscos incluem falhas de integração, atrasos regulatórios e vulnerabilidades de segurança.
+
+\subsection{Linha do tempo}
+
+O cronograma prevê diagnóstico, desenvolvimento, testes, implantação piloto e implementação completa.
+
+\subsection{Custos}
+
+Os custos envolvem aquisição de equipamentos, desenvolvimento de software e infraestrutura.
+
+\section{Limitações do Trabalho} \label{sec:ameacas}
+
+O trabalho limita-se à proposta conceitual e ao planejamento do sistema, não contemplando sua implementação completa em ambiente real.
+
+\section{Considerações Finais} \label{sec:consideracoes}
+
+O projeto apresentado demonstra o potencial das tecnologias inteligentes para reduzir perdas energéticas em ambientes urbanos. A metodologia adotada permitiu estruturar a solução de forma clara e alinhada às necessidades do setor elétrico. Como trabalhos futuros, sugere-se a implementação prática e a avaliação do sistema em cenários reais.
+
+\section*{Agradecimentos} \label{sec:agradecimentos}
+
+Os autores agradecem às instituições e pessoas que contribuíram para a realização deste trabalho.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}
